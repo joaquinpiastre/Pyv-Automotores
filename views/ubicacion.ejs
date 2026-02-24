@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Visítanos en Av. Bartolomé Mitre 1923, San Rafael, Mendoza. Encuentra nuestra ubicación en el mapa.">
+    <title><%= title %></title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('partials/header') %>
+    
+    <section class="section location-page-section">
+        <div class="section-header">
+            <span class="section-tag">Encuéntranos</span>
+            <h2>Nuestra Ubicación</h2>
+            <p class="section-description">Visítanos en nuestro showroom en el corazón de San Rafael</p>
+        </div>
+        <div class="location-container">
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6379.243872496714!2d-68.30444833372027!3d-34.627292969172174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9679a81ef9b67f77%3A0x1cc369ed312be2a8!2sP%20%26%20V%20Automotores!5e0!3m2!1ses-419!2sar!4v1731083844526!5m2!1ses-419!2sar" 
+                    width="600" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de P&V Automotores">
+                </iframe>
+            </div>
+            <div class="location-details">
+                <h3>Dirección</h3>
+                <p><strong>Av. Bartolomé Mitre 1923</strong></p>
+                <p>San Rafael, Mendoza, Argentina</p>
+                <h3 style="margin-top: 30px;">Horarios de Atención</h3>
+                <p>Lunes a Viernes: 9:00 - 19:00</p>
+                <p>Sábados: 9:00 - 13:00</p>
+                <p>Domingos: Cerrado</p>
+                <h3 style="margin-top: 30px;">Contacto</h3>
+                <p>Teléfono: <a href="tel:+542604587784" style="color: var(--primary-color);">+54 260 4587784</a></p>
+                <p>Email: <a href="mailto:info@pyvautomotores.com" style="color: var(--primary-color);">info@pyvautomotores.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/542604587784?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20sus%20vehículos" 
+       target="_blank" 
+       class="whatsapp-float" 
+       aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>
+
+
+

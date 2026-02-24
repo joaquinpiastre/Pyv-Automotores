@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="P&V Automotores - Los mejores vehículos multimarca en San Rafael, Mendoza. Más de 25 años de experiencia.">
+    <title><%= title %></title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('partials/header') %>
+
+    <!-- Sección Hero -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i>
+                <span>25+ Años de Experiencia</span>
+            </div>
+            <h1 class="hero-title" style="color: #ffffff; text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);">Tu Próximo Vehículo Te Espera</h1>
+            <p class="hero-subtitle" style="text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 0, 0, 0.5);">Descubre nuestra exclusiva selección de vehículos multimarca de alta calidad</p>
+            <div class="hero-buttons">
+                <a href="/nosotros" class="btn btn-primary">
+                    <i class="fas fa-info-circle"></i> Conoce Más
+                </a>
+                <a href="/ubicacion" class="btn btn-secondary">
+                    <i class="fas fa-map-marker-alt"></i> Visítanos
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Sección de Estadísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="stat-label">Ubicación Estratégica</div>
+                    <div class="stat-location">San Rafael, Mendoza</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Reseñas de Google -->
+    <section class="reviews-section">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-tag">Lo que dicen nuestros clientes</span>
+                <h2>Reseñas de Google</h2>
+                <p class="section-description">La confianza de nuestros clientes es nuestro mayor logro</p>
+            </div>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Carlos Mendoza</div>
+                                <div class="review-date">Hace 2 meses</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Excelente atención y servicio. Compré mi vehículo hace 6 meses y todo salió perfecto. El personal es muy profesional y el auto está en perfectas condiciones. Totalmente recomendado."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">María González</div>
+                                <div class="review-date">Hace 1 mes</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Muy contenta con mi compra. Me ayudaron a encontrar exactamente lo que buscaba y el proceso de financiación fue muy sencillo. El servicio postventa también es excelente."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Roberto Sánchez</div>
+                                <div class="review-date">Hace 3 meses</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Más de 25 años de experiencia se notan. Compré mi segundo auto aquí y la experiencia fue igual de buena que la primera vez. Profesionales de verdad, confiables y honestos."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Ana Martínez</div>
+                                <div class="review-date">Hace 1 semana</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Increíble atención al cliente. Me asesoraron perfectamente y encontré el auto ideal para mi familia. El precio fue justo y el proceso muy transparente. Gracias P&V Automotores!"</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Juan Pérez</div>
+                                <div class="review-date">Hace 2 semanas</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"La mejor agencia de autos en San Rafael. Variedad de vehículos, precios competitivos y sobre todo, trato humano. Me sentí muy cómodo durante todo el proceso. 100% recomendado."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Laura Fernández</div>
+                                <div class="review-date">Hace 1 mes</div>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Excelente experiencia de principio a fin. El equipo es muy profesional, conocen bien los vehículos y te ayudan a tomar la mejor decisión. Mi auto está perfecto y el servicio postventa es impecable."</p>
+                </div>
+            </div>
+            <div class="reviews-cta">
+                <a href="https://www.google.com/maps/place/P+%26+V+Automotores" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-google"></i> Ver más reseñas en Google
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Características -->
+    <section class="features-section">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-tag">Nuestras Ventajas</span>
+                <h2>¿Por qué elegir P&V Automotores?</h2>
+                <p class="section-description">Comprometidos con la excelencia en cada detalle</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Amplia Variedad</h3>
+                    <p>Contamos con una extensa selección de vehículos multimarca cuidadosamente seleccionados para ofrecerte las mejores opciones del mercado.</p>
+                    <div class="feature-link">
+                        <a href="/nosotros">Ver más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Financiación Flexible</h3>
+                    <p>Planes de financiación personalizados adaptados a tu situación económica. Hacemos realidad tu sueño de tener el vehículo ideal.</p>
+                    <div class="feature-link">
+                        <a href="/ubicacion">Consultar <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Garantía de Calidad</h3>
+                    <p>Más de 25 años de experiencia respaldan nuestra garantía de calidad. Cada vehículo es inspeccionado minuciosamente antes de la venta.</p>
+                    <div class="feature-link">
+                        <a href="/nosotros">Saber más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Servicio Postventa</h3>
+                    <p>Servicio postventa integral y atención personalizada continua. Tu tranquilidad es nuestra prioridad incluso después de la compra.</p>
+                    <div class="feature-link">
+                        <a href="/ubicacion">Contactar <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section class="services-section">
+        <div class="section services-bg">
+            <div class="section-header">
+                <span class="section-tag">Lo que ofrecemos</span>
+                <h2>Nuestros Servicios Premium</h2>
+                <p class="section-description">Soluciones completas para todas tus necesidades automotrices</p>
+            </div>
+            <div class="services-container">
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Venta de Vehículos Usados</h3>
+                    <p>Amplio stock de vehículos usados verificados, inspeccionados y en excelente estado. Encuentra el auto perfecto para ti.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Inspección técnica completa</li>
+                        <li><i class="fas fa-check"></i> Historial verificado</li>
+                        <li><i class="fas fa-check"></i> Garantía incluida</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Asesoramiento Personalizado</h3>
+                    <p>Nuestro equipo de expertos te guía en cada paso para encontrar el vehículo que mejor se adapte a tus necesidades y estilo de vida.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Consultoría especializada</li>
+                        <li><i class="fas fa-check"></i> Análisis de necesidades</li>
+                        <li><i class="fas fa-check"></i> Comparativa de opciones</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Financiación Flexible</h3>
+                    <p>Planes de financiación adaptados a tu perfil crediticio. Hacemos que adquirir tu vehículo sea accesible y cómodo.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Múltiples opciones de pago</li>
+                        <li><i class="fas fa-check"></i> Aprobación rápida</li>
+                        <li><i class="fas fa-check"></i> Tasas competitivas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA (Call to Action) -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <div class="cta-text">
+                <h2>¿Listo para encontrar tu vehículo ideal?</h2>
+                <p>Visítanos en nuestro showroom o contáctanos para una consulta personalizada</p>
+            </div>
+            <div class="cta-buttons">
+                <a href="/ubicacion" class="btn btn-cta-primary">
+                    <i class="fas fa-map-marker-alt"></i> Ver Ubicación
+                </a>
+                <a href="tel:+542604587784" class="btn btn-cta-secondary">
+                    <i class="fas fa-phone"></i> Llamar Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/542604587784?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20sus%20vehículos" 
+       target="_blank" 
+       class="whatsapp-float" 
+       aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Animated Counter for Stats
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const increment = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + '+';
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + '+';
+                }
+            }, 16);
+        }
+
+        // Intersection Observer for Stats Animation
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+                    entry.target.classList.add('animated');
+                    animateCounter(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.stat-number').forEach(stat => {
+            statsObserver.observe(stat);
+        });
+
+        // Smooth Scroll for Hero
+        document.querySelector('.hero-scroll')?.addEventListener('click', () => {
+            window.scrollTo({
+                top: window.innerHeight,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+

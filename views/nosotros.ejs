@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Conoce más sobre P&V Automotores - Más de 25 años de experiencia en vehículos multimarca en San Rafael, Mendoza.">
+    <title><%= title %></title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('partials/header') %>
+    
+    <section class="section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="/imagenes/Auto nosotros.jpg" alt="Auto Nosotros">
+            </div>
+            <div class="about-text">
+                <h2>Sobre Nosotros</h2>
+                <p>Somos una empresa dedicada a ofrecer los mejores vehículos multimarca en la región de San Rafael, Mendoza. Contamos con más de 25 años de experiencia y una larga tradición de calidad y confianza en el mercado automotor. Nuestro compromiso es brindar un servicio excepcional y vehículos de calidad que cumplan con las expectativas de nuestros clientes.</p>
+            </div>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Ubicación</h2>
+                <p>Nos encontramos en una ubicación estratégica en Av. Bartolomé Mitre 1923, San Rafael. Nuestras instalaciones están diseñadas para brindarte una experiencia completa, con oficinas modernas, un showroom espacioso y un área de depósito. Estamos ubicados en el corazón de la ciudad para tu comodidad.</p>
+            </div>
+            <div class="about-image">
+                <img src="/imagenes/Ubicacion.png" alt="Ubicación">
+            </div>
+        </div>
+
+        <div class="about-container">
+            <div class="about-image">
+                <img src="/imagenes/Lo que nos diferencia.png" alt="Lo que nos hace únicos">
+            </div>
+            <div class="about-text">
+                <h2>Lo que nos hace únicos</h2>
+                <p>Ofrecemos una amplia variedad de vehículos usados, con opciones de financiación flexibles y un servicio postventa personalizado. Garantizamos calidad en cada transacción y asumimos la responsabilidad de cualquier inconveniente que pueda surgir, porque para nosotros, el cliente siempre está primero. Nuestro equipo de profesionales está comprometido con brindarte la mejor experiencia de compra.</p>
+            </div>
+        </div>
+    </section>
+    
+    <%- include('partials/footer') %>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/542604587784?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20sus%20vehículos" 
+       target="_blank" 
+       class="whatsapp-float" 
+       aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>
+
+
+

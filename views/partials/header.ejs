@@ -1,0 +1,29 @@
+<header id="main-header">
+    <div class="logo">
+        <a href="/">
+            <img src="/imagenes/Logo.png" alt="PYV Automotores">
+        </a>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="/" class="<%= page === 'inicio' ? 'active' : '' %>">Inicio</a></li>
+            <li><a href="/nosotros" class="<%= page === 'nosotros' ? 'active' : '' %>">Nosotros</a></li>
+            <li><a href="/ubicacion" class="<%= page === 'ubicacion' ? 'active' : '' %>">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<script>
+    // Header scroll effect
+    window.addEventListener('scroll', function() {
+        const header = document.getElementById('main-header');
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+</script>
+
+
+
